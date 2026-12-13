@@ -43,5 +43,6 @@ jobs:
         run: uv run --no-sync python -c "import grafeo; print(grafeo.__version__, grafeo.build_info())"
 
       # --no-sync keeps the upgraded grafeo instead of restoring the locked one
+      # The JavaScript tests need npm packages and do not depend on grafeo: ci.yml runs them
       - name: Run tests
-        run: uv run --no-sync pytest -v
+        run: uv run --no-sync pytest -v --deselect tests/test_ui.py::test_js_unit_tests
