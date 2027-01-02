@@ -2,7 +2,20 @@
 
 All notable changes to anywidget-graph, an interactive graph widget for Python notebooks built on anywidget.
 
-## [1.1.0] - Unreleased
+## [1.1.1] - 2027-01-02
+
+Engine release: the Grafeo backend moves to grafeo 0.6.5 in Python and in the browser, which fixes many queries that returned wrong rows. Some queries that ran on 0.6.3 now fail or return other rows; to keep the older browser engine, stay on anywidget-graph 1.1.0.
+
+### Changed
+
+- **The demo draws 153 relationships** (was 149): grafeo's Silicon Valley dataset now has Raviga as owner of Fiona, what Son of Anton was trained on, and both periods in which Gavin Belson and Jack Barker worked at Hooli. The 64 nodes are the same.
+
+### Dependencies
+
+- **grafeo 0.6.5** (requires `>=0.6.5,<0.7`): the `grafeo` extra needs grafeo 0.6.5, and WASM mode loads `@grafeo-db/wasm` 0.6.5. In GQL, a repeated pattern without an upper limit (`-[:KNOWS]->+`) needs `TRAIL`, `ACYCLIC`, `SIMPLE` or `ANY SHORTEST`, and a misspelled name in a subquery is an error; [its changelog](https://github.com/GrafeoDB/grafeo/blob/main/CHANGELOG.md) lists the rest.
+- **grafeo-datasets 0.6.5** (requires `>=0.6.5`): the `demo` extra needs it, and the WASM demo loads `@grafeo-db/datasets` 0.6.5 from jsDelivr.
+
+## [1.1.0] - 2026-11-16
 
 Python 3.13 release: anywidget-graph needs Python 3.13 or later and is marked stable, the 2D view draws with sigma 4, `demo_graph()` shows grafeo's Silicon Valley demo dataset, and the Grafeo backend moves to grafeo 0.6.3 in Python and in the browser. The 2D view needs a browser with WebGL 2, every extra needs the latest release of its packages, and the `demo` extra now installs `grafeo-datasets`. On Python 3.12, or to keep grafeo 0.6.2 or an older backend client, stay on anywidget-graph 1.0.0.
 

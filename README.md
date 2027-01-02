@@ -401,7 +401,7 @@ graph = Graph(
 
 Grafeo runs in one of three modes, picked with `grafeo_connection_mode` or in the settings panel.
 
-**Embedded** (Python, the default): queries run in the notebook kernel. Requires the `grafeo` extra (`grafeo>=0.6.3,<0.7`).
+**Embedded** (Python, the default): queries run in the notebook kernel. Requires the `grafeo` extra (`grafeo>=0.6.5,<0.7`).
 
 ```python
 import grafeo
@@ -416,7 +416,7 @@ graph = Graph(database_backend="grafeo", grafeo_db=db, query_language="gql")
 graph = Graph(database_backend="grafeo", grafeo_connection_mode="server", grafeo_server_url="http://localhost:7474")
 ```
 
-**WASM**: the engine runs in the browser. `@grafeo-db/wasm` (0.6.3) is downloaded from jsDelivr when you click "Initialize WASM", so nothing extra is installed in Python.
+**WASM**: the engine runs in the browser. `@grafeo-db/wasm` (0.6.5) is downloaded from jsDelivr when you click "Initialize WASM", so nothing extra is installed in Python.
 
 ```python
 graph = Graph(database_backend="grafeo", grafeo_connection_mode="wasm", query_language="gql")
@@ -436,7 +436,7 @@ from anywidget_graph.demo import demo_graph
 demo_graph()  # grafeo's Silicon Valley demo dataset, queried in the browser on Grafeo WASM
 ```
 
-The demo draws the 64 people, companies, products, places and events of grafeo's Silicon Valley demo dataset (`grafeo-datasets` 0.6.3) and their 149 relationships, coloured by node label. Run sends the query in the toolbar to Grafeo WASM, which loads `@grafeo-db/wasm` and `@grafeo-db/datasets` 0.6.3 from jsDelivr, so any GQL on the same data works there. `demo_nodes()` and `demo_edges()` return the data as the widget takes it.
+The demo draws the 64 people, companies, products, places and events of grafeo's Silicon Valley demo dataset (`grafeo-datasets` 0.6.5) and their 153 relationships, coloured by node label. Run sends the query in the toolbar to Grafeo WASM, which loads `@grafeo-db/wasm` and `@grafeo-db/datasets` 0.6.5 from jsDelivr, so any GQL on the same data works there. `demo_nodes()` and `demo_edges()` return the data as the widget takes it.
 
 ### Neo4j (browser-side)
 

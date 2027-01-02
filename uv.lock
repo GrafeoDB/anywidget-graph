@@ -192,7 +192,7 @@ wheels = [
 
 [[package]]
 name = "anywidget-graph"
-version = "1.1.0"
+version = "1.1.1"
 source = { editable = "." }
 dependencies = [
     { name = "anywidget" },
@@ -242,9 +242,9 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "anywidget", specifier = ">=0.11.0" },
-    { name = "grafeo", marker = "extra == 'grafeo'", specifier = ">=0.6.3,<0.7" },
-    { name = "grafeo-datasets", marker = "extra == 'demo'", specifier = ">=0.6.3" },
-    { name = "grafeo-datasets", marker = "extra == 'dev'", specifier = ">=0.6.3" },
+    { name = "grafeo", marker = "extra == 'grafeo'", specifier = ">=0.6.5,<0.7" },
+    { name = "grafeo-datasets", marker = "extra == 'demo'", specifier = ">=0.6.5" },
+    { name = "grafeo-datasets", marker = "extra == 'dev'", specifier = ">=0.6.5" },
     { name = "gremlinpython", marker = "extra == 'cosmosdb'", specifier = ">=3.8.2" },
     { name = "marimo", marker = "python_full_version < '3.15' and extra == 'dev'", specifier = ">=0.25.2" },
     { name = "marimo", marker = "python_full_version < '3.15' and extra == 'examples'", specifier = ">=0.25.2" },
@@ -610,30 +610,30 @@ wheels = [
 
 [[package]]
 name = "grafeo"
-version = "0.6.3"
+version = "0.6.5"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "solvor" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/27/f8/e34c268663685bd0a156ff463ab3546f95e5eee5704d4ab3ef0e1d443238/grafeo-0.6.3.tar.gz", hash = "sha256:5b310cca8d5908e34e06f4fcbc908626b30bd04e62fffbb11d5d5ee1d5e952dc", size = 6363527, upload-time = "2026-11-15T19:32:04.755Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e2/79/1e630ef164528cfbee7ade5eee7220275f0ec5d079d59547b1838bcbcd2f/grafeo-0.6.5.tar.gz", hash = "sha256:80886b9a3a2d68c10e881e7bd95a74b0fe4f609e1a21b0c98a8a705ef2ef135e", size = 9089633, upload-time = "2027-01-01T13:57:49.471Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/49/15/01f49aa2367a34d1c7dcb47e90ab92fad55327c9756153c4a78a9d31954a/grafeo-0.6.3-cp312-abi3-macosx_10_12_x86_64.whl", hash = "sha256:3f58622971a57801212fb743e980fd4d2a4247f9e2dac4405a046345a47f2d42", size = 8686792, upload-time = "2026-11-15T19:31:44.444Z" },
-    { url = "https://files.pythonhosted.org/packages/7b/f9/253fab75ce6104759fcef5acb2a3887a9e662cabcb637aa43868891eebec/grafeo-0.6.3-cp312-abi3-macosx_11_0_arm64.whl", hash = "sha256:849041b7c2a3bdf3a314684b394551891bbfbb6441a3d4ab06b74fffd63375ab", size = 8087562, upload-time = "2026-11-15T19:31:47.596Z" },
-    { url = "https://files.pythonhosted.org/packages/0b/12/336630d788237cd466ef4b84629516e30540ca58a616498b9866bbeb04d3/grafeo-0.6.3-cp312-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:0b39f206daab153faa11f203d746e5d8e8a67692f46ce21fddf03580eea4ecd4", size = 8517771, upload-time = "2026-11-15T19:31:50.427Z" },
-    { url = "https://files.pythonhosted.org/packages/bd/cb/d363fb1f9c042b1dabafb25a4f6a2d7f3f8691b364410c8f54d08cc5a7e4/grafeo-0.6.3-cp312-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:bceb6d705edaafd42aff8be4eb635ef35b5ff1c930beb49ab316d791ab9a5de3", size = 8894121, upload-time = "2026-11-15T19:31:53.349Z" },
-    { url = "https://files.pythonhosted.org/packages/54/34/56ef6a8fb9f3dab2492f186a69d5bdd520c35a9adca017c4d24d510c2bac/grafeo-0.6.3-cp312-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:09d54554824551cb0666fa543558b3a33e0fc70a4f9da337102b8825468665ab", size = 8690916, upload-time = "2026-11-15T19:31:55.538Z" },
-    { url = "https://files.pythonhosted.org/packages/4d/ac/35bc5d7c40f85287c5f6d9a484fb33399ba626e5c7707827bea296063c93/grafeo-0.6.3-cp312-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:500a5b120cf4fe1406b837597fe480303910f77c6d753c54760d05cfd97dd11c", size = 9172469, upload-time = "2026-11-15T19:31:57.78Z" },
-    { url = "https://files.pythonhosted.org/packages/6b/c1/384053856f3741bc9bfdf2ecde0e43b49f10de47f764b6d735f9e2a29ca4/grafeo-0.6.3-cp312-abi3-win32.whl", hash = "sha256:85c33e28a3c7c48c29a0a6c9714d420a258f249901b6e5d6f62d97d58e3128e4", size = 8264906, upload-time = "2026-11-15T19:32:00.305Z" },
-    { url = "https://files.pythonhosted.org/packages/0a/6f/57d843175a67a01731e9af66ee10114cd7d99afefcb121935c7d41955a34/grafeo-0.6.3-cp312-abi3-win_amd64.whl", hash = "sha256:d870f5b88a1923bf77ec3d13fe102bdc2363f00faf35085168def0c3adab53f9", size = 8866694, upload-time = "2026-11-15T19:32:02.683Z" },
+    { url = "https://files.pythonhosted.org/packages/8c/a9/cfc68f9419c20b01de29a5dde52ff55814d52a2453494fc4589121e37924/grafeo-0.6.5-cp312-abi3-macosx_10_12_x86_64.whl", hash = "sha256:384bd5e92cb66017c9a23599c1257b179240c6c646a70a73866e5f5e36645d1e", size = 10339537, upload-time = "2027-01-01T13:57:32.69Z" },
+    { url = "https://files.pythonhosted.org/packages/66/af/45047d1424dbe39ba62538eb58aa5bd864346ee18021055f87f02daeaf38/grafeo-0.6.5-cp312-abi3-macosx_11_0_arm64.whl", hash = "sha256:39b3255aa7c836b453f896b69c885ee9371149db2883c458faa40a489a0c9add", size = 9675633, upload-time = "2027-01-01T13:57:35.232Z" },
+    { url = "https://files.pythonhosted.org/packages/45/b0/d597b2b308c07868903db9d0c5a3fcd8a75e054ddb03e5c027303f4cd34b/grafeo-0.6.5-cp312-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:b5c74f45c70a1e8f132dfb049172aee5fdf8696eeaaabc3d61c9945d5b8bccad", size = 10153057, upload-time = "2027-01-01T13:57:37.035Z" },
+    { url = "https://files.pythonhosted.org/packages/b3/c4/cf45ecf9a81656a7c3b9be04788f08ea827b18386358cfdc95c23f935232/grafeo-0.6.5-cp312-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:a73dba614eeee34de13ae78f485cd27fff1792d71130a83f31b7c133e1c1a348", size = 10590158, upload-time = "2027-01-01T13:57:39.575Z" },
+    { url = "https://files.pythonhosted.org/packages/5f/f6/43f9095778d501e5e8a2a003a965a0c332ced482e345fcff5c8ed152c56c/grafeo-0.6.5-cp312-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:e068e91094061162dbbeb87ca58e565483e6e756d634b60d1fb85171c27f61e0", size = 10333046, upload-time = "2027-01-01T13:57:41.541Z" },
+    { url = "https://files.pythonhosted.org/packages/12/45/fa8b9a612eb5d5d5a0cb8214985fff2201741382982bf23862bf92a5ba61/grafeo-0.6.5-cp312-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:81bdeab03e27f56815a1907f94e53e84163aa432d659271835c83f7ac1be44c2", size = 10874197, upload-time = "2027-01-01T13:57:43.721Z" },
+    { url = "https://files.pythonhosted.org/packages/9f/f4/98371905b86cbbda1b9eaa154f8b29db35f357dbe992cb91877c78bca6ff/grafeo-0.6.5-cp312-abi3-win32.whl", hash = "sha256:49ac5517cf270b4728d0af4cf39229270ea6ed92217465aab6640913cd6f4c97", size = 9902925, upload-time = "2027-01-01T13:57:45.544Z" },
+    { url = "https://files.pythonhosted.org/packages/99/dd/79b3d7642a09b2417dfb92d4e398fcafd4eb45022280f85fc4dbeb2f7179/grafeo-0.6.5-cp312-abi3-win_amd64.whl", hash = "sha256:da0dd6f1ce371282af0c8686c639198401343c5e579b2ffa7ca71b8f73eee613", size = 10550282, upload-time = "2027-01-01T13:57:47.506Z" },
 ]
 
 [[package]]
 name = "grafeo-datasets"
-version = "0.6.3"
+version = "0.6.5"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/05/a3/1824000ef9d9f55acc580d6aaee92acffdff341326dbb2f7716f4cc5cedd/grafeo_datasets-0.6.3.tar.gz", hash = "sha256:b58d0950905755181a9e496e973137c247980ffe361dcb91e171d47cff2b69de", size = 258446, upload-time = "2026-11-15T19:30:57.155Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f9/55/c5d5143c5a3c0a9ee02d51a71d2e3138584c2754b45ea489b0035de980a5/grafeo_datasets-0.6.5.tar.gz", hash = "sha256:13b76e406fc5f5ac95d06805b31d20a135714771a9117214c4a75d138e96877b", size = 291455, upload-time = "2027-01-01T14:55:11.238Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9f/e7/8e127cd346dbcdc15aa26ed2897147e15e82de9076dd1a37c144b84f2bbe/grafeo_datasets-0.6.3-py3-none-any.whl", hash = "sha256:a6ad4c07b0180bd9ec0925b5e3828dd5e38c869f7cb50056f7d5f6bb11482413", size = 268568, upload-time = "2026-11-15T19:30:55.686Z" },
+    { url = "https://files.pythonhosted.org/packages/27/c9/d026746d3348f8324a925a6b8d760e9d4f5d559165401e001cb88d44a2e2/grafeo_datasets-0.6.5-py3-none-any.whl", hash = "sha256:dabe44daef142e9ab96be6f6d8ea83b8ff00adb2089e272d6e07461837fc6d46", size = 302926, upload-time = "2027-01-01T14:55:09.927Z" },
 ]
 
 [[package]]

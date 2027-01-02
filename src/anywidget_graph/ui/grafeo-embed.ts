@@ -8,10 +8,10 @@ import { deleteGlobalSymbol, errorText, globalSymbol, setGlobalSymbol } from "./
 
 // The only place the browser engine version is set. Keep it exact and in
 // lockstep with the `grafeo` Python extra in pyproject.toml.
-export const GRAFEO_WASM_VERSION = "0.6.3";
+export const GRAFEO_WASM_VERSION = "0.6.5";
 export const GRAFEO_WASM_CDN = `https://cdn.jsdelivr.net/npm/@grafeo-db/wasm@${GRAFEO_WASM_VERSION}`;
 // The demo's dataset (grafeo's Silicon Valley demo dataset), exact and in lockstep with the `demo` Python extra
-export const GRAFEO_DATASETS_VERSION = "0.6.3";
+export const GRAFEO_DATASETS_VERSION = "0.6.5";
 export const GRAFEO_DATASETS_CDN = `https://cdn.jsdelivr.net/npm/@grafeo-db/datasets@${GRAFEO_DATASETS_VERSION}`;
 
 // Each widget's in-browser database, keyed by its host model: every view of a widget shares it, and two widgets on a
