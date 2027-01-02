@@ -1,6 +1,6 @@
 [project]
 name = "anywidget-graph"
-version = "1.1.0"
+version = "1.1.1"
 description = "Interactive graph visualization for Python notebooks using anywidget"
 readme = "README.md"
 license = "Apache-2.0"
@@ -32,11 +32,11 @@ dev = [
     "ty>=0.0.104",
     "marimo>=0.25.2; python_version < '3.15'",
     # The demo tests load the published dataset, at the demo extra's range
-    "grafeo-datasets>=0.6.3",
+    "grafeo-datasets>=0.6.5",
 ]
 networkx = ["networkx>=3.7.0"]
 pandas = ["pandas>=3.1.1"]
-grafeo = ["grafeo>=0.6.3,<0.7"]
+grafeo = ["grafeo>=0.6.5,<0.7"]
 cosmosdb = ["gremlinpython>=3.8.2"]
 neo4j = ["neo4j>=6.4.1"]
 arango = ["python-arango>=8.3.7"]
@@ -44,7 +44,7 @@ arango = ["python-arango>=8.3.7"]
 examples = ["marimo>=0.25.2; python_version < '3.15'"]
 embed = []  # Marker extra: WASM loads from CDN on demand
 # demo_graph(): grafeo's Silicon Valley demo dataset; the browser loads the engine and the dataset from jsDelivr
-demo = ["grafeo-datasets>=0.6.3"]
+demo = ["grafeo-datasets>=0.6.5"]
 # Marker extra: the 3D view (Graph3D / view="3d"); Three.js is bundled in the wheel, so it needs no extra Python deps
 3d = []
 

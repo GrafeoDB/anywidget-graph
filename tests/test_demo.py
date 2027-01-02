@@ -26,7 +26,7 @@ def test_demo_graph_configures_wasm_mode():
 def test_demo_graph_draws_the_whole_dataset():
     graph = demo_graph()
     assert len(graph.nodes) == 64
-    assert len(graph.edges) == 149
+    assert len(graph.edges) == 153
     # Eight node labels: each takes one of the eight palette colours
     assert len(Counter(node["labels"][0] for node in graph.nodes)) == 8
     ids = {node["id"] for node in graph.nodes}
